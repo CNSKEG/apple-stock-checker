@@ -1,0 +1,344 @@
+{
+ "store": {
+  "name": "West Town Mall",
+  "address": "7600 Kingston Pike, Knoxville, TN 37919"
+ },
+ "products": [
+  {
+   "title": "iPhone Duo 256GB Star White",
+   "part": "MK1E4LL/A",
+   "status": "AVAILABLE",
+   "label": "In stock",
+   "quote": "Available Today",
+   "changed": "2026-12-03T17:14:13",
+   "order_url": "https://www.apple.com/shop/buy-iphone/iphone-duo/7.6-inch-display-256gb-star-white-unlocked"
+  },
+  {
+   "title": "iPhone Duo 256GB Night Sky",
+   "part": "MK1F4LL/A",
+   "status": "UNAVAILABLE",
+   "label": "Out of stock",
+   "quote": "Currently unavailable",
+   "changed": "2026-12-05T15:00:45",
+   "order_url": "https://www.apple.com/shop/buy-iphone/iphone-duo/7.6-inch-display-256gb-night-sky-unlocked"
+  },
+  {
+   "title": "iPhone Duo 512GB Star White",
+   "part": "MK1G4LL/A",
+   "status": "AVAILABLE",
+   "label": "In stock",
+   "quote": "Available Today",
+   "changed": "2026-12-05T13:26:41",
+   "order_url": "https://www.apple.com/shop/buy-iphone/iphone-duo/7.6-inch-display-512gb-star-white-unlocked"
+  },
+  {
+   "title": "iPhone Duo 512GB Night Sky",
+   "part": "MK1H4LL/A",
+   "status": "UNAVAILABLE",
+   "label": "Out of stock",
+   "quote": "Currently unavailable",
+   "changed": "2026-12-05T13:40:50",
+   "order_url": "https://www.apple.com/shop/buy-iphone/iphone-duo/7.6-inch-display-512gb-night-sky-unlocked"
+  }
+ ],
+ "events": [
+  {
+   "time": "2026-12-02T13:55:44",
+   "kind": "in_stock",
+   "text": "iPhone Duo 256GB Star White in stock: Available Today"
+  },
+  {
+   "time": "2026-12-02T13:57:44",
+   "kind": "gone",
+   "text": "iPhone Duo 256GB Star White sold out"
+  },
+  {
+   "time": "2026-12-02T13:57:44",
+   "kind": "in_stock",
+   "text": "iPhone Duo 256GB Night Sky in stock: Available Today"
+  },
+  {
+   "time": "2026-12-02T14:09:32",
+   "kind": "gone",
+   "text": "iPhone Duo 256GB Night Sky sold out"
+  },
+  {
+   "time": "2026-12-02T14:17:47",
+   "kind": "in_stock",
+   "text": "iPhone Duo 256GB Night Sky in stock: Available Today"
+  },
+  {
+   "time": "2026-12-02T15:01:46",
+   "kind": "gone",
+   "text": "iPhone Duo 256GB Night Sky sold out"
+  },
+  {
+   "time": "2026-12-03T00:34:38",
+   "kind": "in_stock",
+   "text": "iPhone Duo 256GB Star White in stock: Available Today"
+  },
+  {
+   "time": "2026-12-03T09:37:46",
+   "kind": "gone",
+   "text": "iPhone Duo 256GB Star White sold out"
+  },
+  {
+   "time": "2026-12-03T12:31:42",
+   "kind": "in_stock",
+   "text": "iPhone Duo 256GB Star White in stock: Available Today"
+  },
+  {
+   "time": "2026-12-03T12:33:42",
+   "kind": "in_stock",
+   "text": "iPhone Duo 256GB Night Sky in stock: Available Today"
+  },
+  {
+   "time": "2026-12-03T14:08:30",
+   "kind": "gone",
+   "text": "iPhone Duo 256GB Star White sold out"
+  },
+  {
+   "time": "2026-12-03T14:08:30",
+   "kind": "gone",
+   "text": "iPhone Duo 256GB Night Sky sold out"
+  },
+  {
+   "time": "2026-12-03T14:10:44",
+   "kind": "in_stock",
+   "text": "iPhone Duo 256GB Star White in stock: Available Today"
+  },
+  {
+   "time": "2026-12-03T14:10:45",
+   "kind": "in_stock",
+   "text": "iPhone Duo 256GB Night Sky in stock: Available Today"
+  },
+  {
+   "time": "2026-12-03T16:26:11",
+   "kind": "gone",
+   "text": "iPhone Duo 256GB Night Sky sold out"
+  },
+  {
+   "time": "2026-12-03T16:38:23",
+   "kind": "gone",
+   "text": "iPhone Duo 256GB Star White sold out"
+  },
+  {
+   "time": "2026-12-03T16:39:14",
+   "kind": "in_stock",
+   "text": "iPhone Duo 256GB Star White in stock: Available Today"
+  },
+  {
+   "time": "2026-12-03T16:45:20",
+   "kind": "gone",
+   "text": "iPhone Duo 256GB Star White sold out"
+  },
+  {
+   "time": "2026-12-03T16:47:09",
+   "kind": "in_stock",
+   "text": "iPhone Duo 256GB Star White in stock: Available Today"
+  },
+  {
+   "time": "2026-12-03T16:57:16",
+   "kind": "in_stock",
+   "text": "iPhone Duo 256GB Night Sky in stock: Available Today"
+  },
+  {
+   "time": "2026-12-03T17:05:20",
+   "kind": "gone",
+   "text": "iPhone Duo 256GB Star White sold out"
+  },
+  {
+   "time": "2026-12-03T17:05:20",
+   "kind": "gone",
+   "text": "iPhone Duo 256GB Night Sky sold out"
+  },
+  {
+   "time": "2026-12-03T17:06:16",
+   "kind": "in_stock",
+   "text": "iPhone Duo 256GB Star White in stock: Available Today"
+  },
+  {
+   "time": "2026-12-03T17:06:17",
+   "kind": "in_stock",
+   "text": "iPhone Duo 256GB Night Sky in stock: Available Today"
+  },
+  {
+   "time": "2026-12-03T17:08:20",
+   "kind": "gone",
+   "text": "iPhone Duo 256GB Star White sold out"
+  },
+  {
+   "time": "2026-12-03T17:08:20",
+   "kind": "gone",
+   "text": "iPhone Duo 256GB Night Sky sold out"
+  },
+  {
+   "time": "2026-12-03T17:09:16",
+   "kind": "in_stock",
+   "text": "iPhone Duo 256GB Star White in stock: Available Today"
+  },
+  {
+   "time": "2026-12-03T17:09:16",
+   "kind": "in_stock",
+   "text": "iPhone Duo 256GB Night Sky in stock: Available Today"
+  },
+  {
+   "time": "2026-12-03T17:13:24",
+   "kind": "gone",
+   "text": "iPhone Duo 256GB Star White sold out"
+  },
+  {
+   "time": "2026-12-03T17:13:24",
+   "kind": "gone",
+   "text": "iPhone Duo 256GB Night Sky sold out"
+  },
+  {
+   "time": "2026-12-03T17:14:13",
+   "kind": "in_stock",
+   "text": "iPhone Duo 256GB Star White in stock: Available Today"
+  },
+  {
+   "time": "2026-12-03T17:14:13",
+   "kind": "in_stock",
+   "text": "iPhone Duo 256GB Night Sky in stock: Available Today"
+  },
+  {
+   "time": "2026-12-04T08:51:16",
+   "kind": "gone",
+   "text": "iPhone Duo 256GB Night Sky sold out"
+  },
+  {
+   "time": "2026-12-04T09:08:34",
+   "kind": "in_stock",
+   "text": "iPhone Duo 512GB Star White in stock: Available Today"
+  },
+  {
+   "time": "2026-12-04T15:44:36",
+   "kind": "in_stock",
+   "text": "iPhone Duo 512GB Night Sky in stock: Available Today"
+  },
+  {
+   "time": "2026-12-04T15:52:45",
+   "kind": "gone",
+   "text": "iPhone Duo 512GB Star White sold out"
+  },
+  {
+   "time": "2026-12-04T15:59:45",
+   "kind": "gone",
+   "text": "iPhone Duo 512GB Night Sky sold out"
+  },
+  {
+   "time": "2026-12-04T16:46:32",
+   "kind": "in_stock",
+   "text": "iPhone Duo 512GB Night Sky in stock: Available Today"
+  },
+  {
+   "time": "2026-12-04T17:05:18",
+   "kind": "blind",
+   "text": "Checker blind after 5 failed checks"
+  },
+  {
+   "time": "2026-12-04T17:20:52",
+   "kind": "recovered",
+   "text": "Checker recovered"
+  },
+  {
+   "time": "2026-12-04T20:04:42",
+   "kind": "in_stock",
+   "text": "iPhone Duo 512GB Star White in stock: Available Tomorrow"
+  },
+  {
+   "time": "2026-12-04T22:04:50",
+   "kind": "gone",
+   "text": "iPhone Duo 512GB Night Sky sold out"
+  },
+  {
+   "time": "2026-12-05T09:44:46",
+   "kind": "gone",
+   "text": "iPhone Duo 512GB Star White sold out"
+  },
+  {
+   "time": "2026-12-05T11:25:20",
+   "kind": "blind",
+   "text": "Checker blind after 5 failed checks"
+  },
+  {
+   "time": "2026-12-05T11:34:35",
+   "kind": "recovered",
+   "text": "Checker recovered"
+  },
+  {
+   "time": "2026-12-05T13:26:41",
+   "kind": "in_stock",
+   "text": "iPhone Duo 512GB Star White in stock: Available Today"
+  },
+  {
+   "time": "2026-12-05T13:30:35",
+   "kind": "in_stock",
+   "text": "iPhone Duo 512GB Night Sky in stock: Available Today"
+  },
+  {
+   "time": "2026-12-05T13:40:50",
+   "kind": "gone",
+   "text": "iPhone Duo 512GB Night Sky sold out"
+  },
+  {
+   "time": "2026-12-05T13:58:30",
+   "kind": "in_stock",
+   "text": "iPhone Duo 256GB Night Sky in stock: Available Today"
+  },
+  {
+   "time": "2026-12-05T15:00:45",
+   "kind": "gone",
+   "text": "iPhone Duo 256GB Night Sky sold out"
+  }
+ ],
+ "checker": {
+  "last_check": "2026-12-05T15:10:46",
+  "last_attempt": "2026-12-05T15:10:29",
+  "failures_in_row": 0,
+  "blind": false,
+  "interval_minutes": 2,
+  "checks_today": 399,
+  "failures_today": 6,
+  "peak_windows": [
+   [
+    "09:00",
+    "11:00"
+   ],
+   [
+    "15:30",
+    "17:30"
+   ]
+  ],
+  "schedule": [
+   [
+    "06:00",
+    "09:00",
+    2
+   ],
+   [
+    "09:00",
+    "11:00",
+    1
+   ],
+   [
+    "11:00",
+    "15:30",
+    2
+   ],
+   [
+    "15:30",
+    "17:30",
+    1
+   ],
+   [
+    "17:30",
+    "20:00",
+    2
+   ]
+  ]
+ },
+ "heartbeat_minutes": 10,
+ "generated": "2026-12-05T15:10:46-05:00"
+}
